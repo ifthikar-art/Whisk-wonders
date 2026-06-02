@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Whisk Wonders - Premium homemade bakery specializing in cakes, brownies, and custom treats. Baked with love, Every bite a delight.">
+    <title>Whisk Wonders | Premium Homemade Bakery</title>
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=Montserrat:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Preloader -->
+    <div class="preloader">
+        <div class="loader-content">
+            <h1 class="logo-text">Whisk Wonders</h1>
+            <div class="loader-bar"></div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <span class="logo-main">WHISK WONDERS</span>
+            </a>
+            
+            <ul class="nav-links">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <button id="dark-mode-toggle" aria-label="Toggle Dark Mode"><i class="fas fa-moon"></i></button>
+                <a href="https://wa.me/919159628362" class="btn-nav">Order Now</a>
+                <button class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-bg">
+            <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&q=80&w=1920" alt="Bakery Background" class="parallax-bg">
+        </div>
+        <div class="container hero-content">
+            <h4 class="reveal">Welcome to Whisk Wonders</h4>
+            <h1 class="reveal">Baked with love, <br><span class="accent">Every bite a delight</span></h1>
+            <p class="reveal">Experience the elegance of handcrafted homemade treats, made with the finest ingredients and a touch of magic.</p>
+            <div class="hero-btns reveal">
+                <a href="#menu" class="btn btn-primary">View Menu</a>
+                <a href="https://wa.me/919159628362" class="btn btn-outline"><i class="fab fa-whatsapp"></i> WhatsApp Us</a>
+            </div>
+        </div>
+        <div class="floral-element floral-1"></div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about section">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-img reveal-left">
+                    <img src="https://images.unsplash.com/photo-1556910103-1c02745aae4d?auto=format&fit=crop&q=80&w=800" alt="Baking Process" class="img-main">
+                    <div class="img-floating">
+                        <img src="https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?auto=format&fit=crop&q=80&w=400" alt="Pastries">
+                    </div>
+                </div>
+                <div class="about-text reveal-right">
+                    <span class="subtitle">Our Story</span>
+                    <h2>Handcrafted Perfection</h2>
+                    <p>Whisk Wonders is a boutique homemade bakery dedicated to creating moments of joy. We specialize in premium cakes, fudgy brownies, delicate blondies, and bespoke desserts.</p>
+                    <ul class="features-list">
+                        <li><i class="fas fa-check"></i> 100% Fresh Ingredients</li>
+                        <li><i class="fas fa-check"></i> Made-to-order Creations</li>
+                        <li><i class="fas fa-check"></i> Custom Celebration Cakes</li>
+                        <li><i class="fas fa-check"></i> No Preservatives</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-secondary">Learn More</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Best Sellers -->
+    <section class="best-sellers section bg-alt">
+        <div class="container text-center">
+            <span class="subtitle">Favorites</span>
+            <h2>Our Best Sellers</h2>
+            <div class="product-grid">
+                <!-- Assorted Brownie -->
+                <div class="product-card reveal-up">
+                    <div class="product-img">
+                        <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&q=80&w=600" alt="Assorted Brownie">
+                        <span class="tag">Popular</span>
+                    </div>
+                    <h3>Assorted Brownie</h3>
+                    <p class="price">₹750</p>
+                </div>
+                <!-- Dreamcake -->
+                <div class="product-card reveal-up" style="transition-delay: 0.1s;">
+                    <div class="product-img">
+                        <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&q=80&w=600" alt="Dreamcake">
+                        <span class="tag">Premium</span>
+                    </div>
+                    <h3>5-in-1 Dreamcake</h3>
+                    <p class="price">₹450</p>
+                </div>
+                <!-- Bento Cake -->
+                <div class="product-card reveal-up" style="transition-delay: 0.2s;">
+                    <div class="product-img">
+                        <img src="https://images.unsplash.com/photo-1535141192574-5d4897c12636?auto=format&fit=crop&q=80&w=600" alt="Bento Cake">
+                        <span class="tag">Cute</span>
+                    </div>
+                    <h3>Bento Cake</h3>
+                    <p class="price">Custom</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Full Menu Section -->
+    <section id="menu" class="menu section">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="subtitle">Deliciousness</span>
+                <h2>Explore Our Menu</h2>
+                
+                <div class="menu-controls">
+                    <div class="search-box">
+                        <input type="text" id="menu-search" placeholder="Search for treats...">
+                        <i class="fas fa-search"></i>
+                    </div>
+                    <div class="filter-tabs">
+                        <button class="filter-btn active" data-filter="all">All</button>
+                        <button class="filter-btn" data-filter="brownies">Brownies</button>
+                        <button class="filter-btn" data-filter="blondes">Blondes</button>
+                        <button class="filter-btn" data-filter="jars">Jar Cakes</button>
+                        <button class="filter-btn" data-filter="cakes">Cakes</button>
+                        <button class="filter-btn" data-filter="birthday">Birthday Cakes</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-container" id="menu-items">
+                <!-- Brownies -->
+                <div class="menu-item" data-category="brownies">
+                    <div class="item-info">
+                        <h3>Assorted Brownie (1/2kg)</h3>
+                        <p>A mix of our best flavors</p>
+                    </div>
+                    <span class="item-price">₹750</span>
+                </div>
+                <div class="menu-item" data-category="brownies">
+                    <div class="item-info">
+                        <h3>Triple Chocolate</h3>
+                        <p>Milk, dark, and white chocolate</p>
+                    </div>
+                    <span class="item-price">₹699</span>
+                </div>
+                <div class="menu-item" data-category="brownies">
+                    <div class="item-info">
+                        <h3>Double Chocolate</h3>
+                        <p>Rich and fudgy</p>
+                    </div>
+                    <span class="item-price">₹599</span>
+                </div>
+                <div class="menu-item" data-category="brownies">
+                    <div class="item-info">
+                        <h3>Nuts Brownie</h3>
+                        <p>Loaded with roasted walnuts</p>
+                    </div>
+                    <span class="item-price">₹550</span>
+                </div>
+
+                <!-- Blondes -->
+                <div class="menu-item" data-category="blondes">
+                    <div class="item-info">
+                        <h3>Badam Blonde (1/2kg)</h3>
+                        <p>Almond richness in every bite</p>
+                    </div>
+                    <span class="item-price">₹650</span>
+                </div>
+                <div class="menu-item" data-category="blondes">
+                    <div class="item-info">
+                        <h3>Rose Milk Blonde</h3>
+                        <p>Infused with delicate floral notes</p>
+                    </div>
+                    <span class="item-price">₹650</span>
+                </div>
+
+                <!-- Jars -->
+                <div class="menu-item" data-category="jars">
+                    <div class="item-info">
+                        <h3>Rasamalai Jar Cake</h3>
+                        <p>Fusion delight in a jar</p>
+                    </div>
+                    <span class="item-price">₹85</span>
+                </div>
+                <div class="menu-item" data-category="jars">
+                    <div class="item-info">
+                        <h3>Chocolate Jar Cake</h3>
+                        <p>Layers of moist cake & ganache</p>
+                    </div>
+                    <span class="item-price">₹85</span>
+                </div>
+
+                <!-- Birthday Cakes -->
+                <div class="menu-item" data-category="birthday">
+                    <div class="item-info">
+                        <h3>Pinata Cake</h3>
+                        <p>With wooden hammer included</p>
+                    </div>
+                    <span class="item-price">Enquire</span>
+                </div>
+                <div class="menu-item" data-category="birthday">
+                    <div class="item-info">
+                        <h3>Choco Truffle</h3>
+                        <p>Premium dark chocolate couverture</p>
+                    </div>
+                    <span class="item-price">Enquire</span>
+                </div>
+            </div>
+            
+            <div class="menu-footer text-center">
+                <p>Prices may vary based on customization. All weights are approximate.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="why-us section">
+        <div class="container">
+            <div class="features-grid">
+                <div class="feature-box">
+                    <div class="icon"><i class="fas fa-leaf"></i></div>
+                    <h3>Fresh Ingredients</h3>
+                    <p>Only the highest quality butter, chocolate, and seasonal fruits.</p>
+                </div>
+                <div class="feature-box">
+                    <div class="icon"><i class="fas fa-home"></i></div>
+                    <h3>Homemade Quality</h3>
+                    <p>Every order is baked personally with home-style warmth.</p>
+                </div>
+                <div class="feature-box">
+                    <div class="icon"><i class="fas fa-birthday-cake"></i></div>
+                    <h3>Custom Orders</h3>
+                    <p>We bring your dream cake vision to life for any occasion.</p>
+                </div>
+                <div class="feature-box">
+                    <div class="icon"><i class="fas fa-award"></i></div>
+                    <h3>Premium Taste</h3>
+                    <p>A luxury taste experience that keeps you coming back.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery section">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="subtitle">Visual Feast</span>
+                <h2>Gallery</h2>
+            </div>
+            <div class="masonry-gallery">
+                <div class="gallery-item"><img src="https://images.unsplash.com/photo-1588195538326-c5b1e9f80a1b?auto=format&fit=crop&q=80&w=600" alt="Cake 1"></div>
+                <div class="gallery-item"><img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?auto=format&fit=crop&q=80&w=600" alt="Cake 2"></div>
+                <div class="gallery-item"><img src="https://images.unsplash.com/photo-1557308535-4421df77481f?auto=format&fit=crop&q=80&w=600" alt="Cake 3"></div>
+                <div class="gallery-item"><img src="https://images.unsplash.com/photo-1563729784474-d77dbb933a9e?auto=format&fit=crop&q=80&w=600" alt="Cake 4"></div>
+                <div class="gallery-item"><img src="https://images.unsplash.com/photo-1519340333755-5672c7ec9aa2?auto=format&fit=crop&q=80&w=600" alt="Cake 5"></div>
+                <div class="gallery-item"><img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&q=80&w=600" alt="Cake 6"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials section bg-alt">
+        <div class="container text-center">
+            <span class="subtitle">Love from Clients</span>
+            <h2>Testimonials</h2>
+            <div class="testimonial-slider">
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p>"The Triple Chocolate Brownies are out of this world! So fudgy and rich."</p>
+                    <h4>- Priya Sharma</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq section">
+        <div class="container">
+            <h2 class="text-center">Common Questions</h2>
+            <div class="faq-container">
+                <div class="faq-item">
+                    <div class="faq-question">How do I place an order? <i class="fas fa-chevron-down"></i></div>
+                    <div class="faq-answer">You can order directly through our WhatsApp link or by calling us.</div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">How many days in advance should I order? <i class="fas fa-chevron-down"></i></div>
+                    <div class="faq-answer">For custom cakes, 3-4 days in advance is preferred. Brownies can be ordered 24 hours prior.</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact section">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h2>Get in Touch</h2>
+                    <p>Have a custom requirement? Let's discuss your next celebration!</p>
+                    <div class="contact-links">
+                        <a href="tel:9159628362"><i class="fas fa-phone"></i> 9159628362</a>
+                        <a href="https://instagram.com/whisk_wonders" target="_blank"><i class="fab fa-instagram"></i> @whisk_wonders</a>
+                        <a href="https://wa.me/919159628362"><i class="fab fa-whatsapp"></i> Chat on WhatsApp</a>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form id="bakery-form">
+                        <input type="text" placeholder="Your Name" required>
+                        <input type="email" placeholder="Email Address" required>
+                        <textarea placeholder="Tell us what you're looking for..." rows="5"></textarea>
+                        <button type="submit" class="btn btn-primary">Send Inquiry</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h3>WHISK WONDERS</h3>
+                    <p>Baked with love, Every bite a delight.</p>
+                </div>
+                <div class="footer-links">
+                    <a href="#home">Home</a>
+                    <a href="#about">About</a>
+                    <a href="#menu">Menu</a>
+                    <a href="#gallery">Gallery</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Whisk Wonders. Handcrafted with ❤️</p>
+            </div>
+        </div>
+    </footer>
+
+    <button id="back-to-top"><i class="fas fa-arrow-up"></i></button>
+
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>
